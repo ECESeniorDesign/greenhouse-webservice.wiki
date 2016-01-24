@@ -1,6 +1,6 @@
 To interface sensors with the model structure in the web service, be sure to do the following:
 
-* Add the greenhouse to `sys.path`
+* Add the greenhouse-webservice directory to `sys.path`
 * Ensure that your sensor's name is in `SensorDataPoint.SENSORS` (in app/models.py). If it is not, add it.
     * For example, if you had a conductivity sensor, ensure that "conductivity" is in `SensorDataPoint.SENSORS`
 
