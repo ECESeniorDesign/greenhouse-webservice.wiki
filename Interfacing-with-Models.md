@@ -21,5 +21,5 @@ sensor_name = "conductivity"
 sensor_value = 87.5
 plant = models.Plant.for_slot(slot, raise_if_not_found=False)
 if plant:
-    plant.record(sensor_name, sensor_value)
+    plant.record_sensor(sensor_name, sensor_value)
 ```
